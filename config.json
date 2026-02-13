@@ -1,0 +1,9 @@
+{
+  "palette": {
+    "#FFFFFF": {"x": 100, "y": 100},
+    "#000000": {"x": 120, "y": 100}
+  },
+  "default_click_delay_s": 0.05,
+  "picker_key": "i",
+  "paint_key": "space"
+}
